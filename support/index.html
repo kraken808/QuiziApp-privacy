@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuiziApp — Support</title>
+<link rel="stylesheet" href="../style.css">
+<script>
+  (function () {
+    var supported = ["en", "ru", "kk", "es"];
+    var lang = (navigator.language || "en").slice(0, 2).toLowerCase();
+    var target = supported.indexOf(lang) !== -1 ? lang : "en";
+    window.location.replace(target + ".html");
+  })();
+</script>
+</head>
+<body>
+  <h1>QuiziApp — Support</h1>
+  <p class="meta">Redirecting to your language…</p>
+  <div class="langs">
+    <a href="en.html">English</a>
+    <a href="ru.html">Русский</a>
+    <a href="kk.html">Қазақша</a>
+    <a href="es.html">Español</a>
+  </div>
+</body>
+</html>
